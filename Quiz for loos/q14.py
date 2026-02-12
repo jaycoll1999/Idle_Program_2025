@@ -1,0 +1,4 @@
+#20) What will the following code print:
+
+for i in range(5):
+    print(i*2)
